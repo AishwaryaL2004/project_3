@@ -1,0 +1,91 @@
+/* Background styling */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #7a7dff, #7741c8);
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    padding: 40px 45px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+/* Heading */
+.container h2 {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.container p {
+    margin: 10px 0 25px;
+    color: #666;
+    font-size: 15px;
+}
+
+/* Form labels */
+.container label {
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 18px;
+}
+
+/* Inputs, Select, Textarea */
+.container input,
+.container select,
+.container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s ease;
+    box-sizing: border-box;
+}
+
+/* Input focus effect */
+.container input:focus,
+.container select:focus,
+.container textarea:focus {
+    border-color: #6a7cff;
+}
+
+/* Textarea height */
+.container textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Submit button */
+.container button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #6a7cff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: 0.25s ease;
+}
+
+.container button:hover {
+    background: #5a6afe;
+}
